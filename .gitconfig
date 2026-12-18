@@ -1,0 +1,9 @@
+[init]
+	defaultBranch = main
+
+[user]
+	name = ossyrian
+	email = dev@mugi.simplelogin.com
+
+[core]
+	sshCommand = ssh -i ~/.ssh/ossyrian
