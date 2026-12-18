@@ -2,9 +2,9 @@ import { mount } from "svelte";
 
 import App from "./App.svelte";
 
-const target = document.getElementById("app");
+const target = document.querySelector("#app");
 if (!target) {
   throw new Error("index.html has no #app element");
 }
 
-export default mount(App, { target });
+mount(App, { target });
