@@ -1,0 +1,4 @@
+{
+  "extends": ["@tsconfig/node26/tsconfig.json", "../../tsconfig.base.json"],
+  "include": ["vite.config.ts"]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "@wabi/server",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "@wabi/core": "workspace:*"
+  },
+  "devDependencies": {
+    "@tsconfig/node26": "^26.0.2",
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "~7.0.2"
+  }
+}
