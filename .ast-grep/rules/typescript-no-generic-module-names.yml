@@ -1,0 +1,25 @@
+id: typescript-no-generic-module-names
+language: typescript
+severity: error
+message: This module name says nothing about its responsibility. Name the module for what its code does, and put the code beside the code it serves.
+rule:
+  kind: program
+files:
+  - "**/utils.ts"
+  - "**/utils/**/*.ts"
+  - "**/util.ts"
+  - "**/util/**/*.ts"
+  - "**/helpers.ts"
+  - "**/helpers/**/*.ts"
+  - "**/helper.ts"
+  - "**/common.ts"
+  - "**/common/**/*.ts"
+  - "**/misc.ts"
+  - "**/shared.ts"
+ignores:
+  - "**/*.d.ts"
+  - "**/generated/**"
+  - "**/__generated__/**"
+  - "**/generated.ts"
+  - "**/*.generated.ts"
+  - "**/*.gen.ts"

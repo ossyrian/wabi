@@ -1,0 +1,8 @@
+id: css-no-comments
+language: css
+severity: error
+message: >-
+  Comments are banned in styles too. Name classes and custom properties so
+  they explain themselves, and put the reasoning in the commit message.
+rule:
+  kind: comment

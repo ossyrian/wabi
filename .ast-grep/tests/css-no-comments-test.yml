@@ -1,0 +1,5 @@
+id: css-no-comments
+valid:
+  - "p { color: red; }"
+invalid:
+  - "/* a note */ p { color: red; }"

@@ -1,0 +1,21 @@
+id: typescript-no-scratch-files
+language: typescript
+severity: error
+message: This looks like a scratch file. Put a probe in a test, in a git-ignored directory, or delete it.
+rule:
+  kind: program
+files:
+  - "**/tmp.ts"
+  - "**/temp.ts"
+  - "**/scratch.ts"
+  - "**/scratch-*.ts"
+  - "**/scratch_*.ts"
+  - "**/test.ts"
+  - "**/foo.ts"
+ignores:
+  - "**/*.d.ts"
+  - "**/generated/**"
+  - "**/__generated__/**"
+  - "**/generated.ts"
+  - "**/*.generated.ts"
+  - "**/*.gen.ts"

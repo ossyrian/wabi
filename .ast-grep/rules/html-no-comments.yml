@@ -1,0 +1,10 @@
+id: html-no-comments
+language: html
+severity: error
+message: >-
+  Comments are banned in Svelte markup too. Make component and element names
+  explain the markup, and put the reasoning in the commit message.
+rule:
+  kind: comment
+files:
+  - "**/*.svelte"

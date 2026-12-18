@@ -1,0 +1,5 @@
+id: html-no-comments
+valid:
+  - <p>{name}</p>
+invalid:
+  - <!-- a note --><p>{name}</p>

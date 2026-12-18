@@ -1,0 +1,16 @@
+id: typescript-no-code-comments
+valid:
+  - |
+    /** The version of the sync protocol. */
+    export const PROTOCOL_VERSION = 1;
+  - /// <reference types="vite/client" />
+  - "// SPDX-License-Identifier: AGPL-3.0-only"
+invalid:
+  - |
+    // bump this on breaking changes
+    export const PROTOCOL_VERSION = 1;
+  - |
+    function f() {
+      /** not a doc comment here */
+      return 1;
+    }

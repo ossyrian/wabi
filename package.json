@@ -6,10 +6,12 @@
   "scripts": {
     "lint": "oxlint --type-aware",
     "format": "oxfmt",
-    "check": "oxfmt --check && pnpm lint && pnpm typecheck",
-    "typecheck": "pnpm -r typecheck"
+    "check": "oxfmt --check && pnpm lint && pnpm rules && pnpm typecheck",
+    "typecheck": "pnpm -r typecheck",
+    "rules": "ast-grep scan"
   },
   "devDependencies": {
+    "@ast-grep/cli": "^0.51.4",
     "oxfmt": "^0.83.0",
     "oxlint": "^1.98.0",
     "oxlint-tsgolint": "^7.0.2009"

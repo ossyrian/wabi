@@ -1,0 +1,12 @@
+id: typescript-import-workspace-packages-by-name
+valid:
+  - import { PROTOCOL_VERSION } from "@wabi/core";
+  - import App from "./App.svelte";
+  - import { helper } from "../lib/helper.ts";
+  - import { createServer } from "node:http";
+  - export { PROTOCOL_VERSION } from "@wabi/core";
+invalid:
+  - import { PROTOCOL_VERSION } from "../../../packages/core/src/index.ts";
+  - import { PROTOCOL_VERSION } from "@wabi/core/src/index.ts";
+  - export { PROTOCOL_VERSION } from "../../packages/core/src/index.ts";
+  - const core = await import("@wabi/core/src/index.ts");

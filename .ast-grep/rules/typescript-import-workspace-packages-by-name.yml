@@ -1,0 +1,22 @@
+id: typescript-import-workspace-packages-by-name
+language: typescript
+severity: error
+message: >-
+  Import another workspace package by its name and entry point, such as
+  import { PROTOCOL_VERSION } from "@wabi/core". A relative path into another
+  package, or a deep import into its files, skips the package's public API.
+rule:
+  kind: string
+  regex: ^["'](\.\./)+(apps|packages)/|^["']@wabi/[^/"']+/
+  any:
+    - inside:
+        any:
+          - kind: import_statement
+          - kind: export_statement
+    - inside:
+        kind: arguments
+        inside:
+          kind: call_expression
+          has:
+            field: function
+            kind: import
