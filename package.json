@@ -4,13 +4,18 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "lint": "oxlint --no-error-on-unmatched-pattern",
+    "lint": "oxlint --type-aware --no-error-on-unmatched-pattern",
     "format": "oxfmt",
-    "check": "oxfmt --check && pnpm lint"
+    "check": "oxfmt --check && pnpm lint",
+    "typecheck": "tsc"
   },
   "devDependencies": {
+    "@tsconfig/node26": "^26.0.2",
+    "@types/node": "^26.6.12",
     "oxfmt": "^0.83.0",
-    "oxlint": "^1.98.0"
+    "oxlint": "^1.98.0",
+    "oxlint-tsgolint": "^7.0.2009",
+    "typescript": "^7.0.2"
   },
   "engines": {
     "node": ">=26"
