@@ -16,4 +16,4 @@ We in the modern day are quick to assign value judgments to things like food and
 
 Wabi tries to be objective in _the way it presents data_; it also tries to help _you_ be objective in _the way you approach tracking_. If you're the kind of person who thrives on having all possible numbers lined up in front of you and having the most accurate data possible, that is fine - Wabi will try to accommodate you. If you're the kind of person who struggles with the same thing and so would rather avoid using the app during sensitive periods, that is also fine - Wabi will try to accommodate you.
 
-Ultimately, Wabi exists to be a data-driven companion for whatever your goal may be. It aims to do so with however much or little information you choose to give it.
+Either way, Wabi hopes to make the data something you don't have to be afraid of. It tries to do that by letting you decide how much you see/when you see it, showing you the bigger picture and not emphasizing any single number, and never telling you - implicitly or explicitly - what the data means about you.
